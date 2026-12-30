@@ -1,20 +1,9 @@
 ﻿[
-  {
-    "title": "RAJS26",
-    "type": "Avatar",
-    "imageUrl": "./assets/avatar.gif",
-    "pageUrl": "https://giphy.com/channel/rajs26"
-  },
-  {
-    "title": "YES!",
-    "type": "GIF",
-    "imageUrl": "./assets/yes.gif",
-    "pageUrl": "https://giphy.com/channel/rajs26"
-  },
-  {
-    "title": "NOPE",
-    "type": "Sticker",
-    "imageUrl": "./assets/nope-sticker.gif",
-    "pageUrl": "https://giphy.com/channel/rajs26"
-  }
+  { "title": "RAJS26", "type": "Avatar", "imageUrl": "./assets/avatar.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "YES!", "type": "GIF", "imageUrl": "./assets/yes.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "NOPE", "type": "Sticker", "imageUrl": "./assets/nope-sticker.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "BRB", "type": "GIF", "imageUrl": "./assets/brb.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "VIBE", "type": "Sticker", "imageUrl": "./assets/vibe-sticker.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "LOAD...", "type": "GIF", "imageUrl": "./assets/loading.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "GG", "type": "Sticker", "imageUrl": "./assets/gg-sticker.gif", "pageUrl": "https://giphy.com/channel/rajs26" }
 ]
