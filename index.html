@@ -19,51 +19,45 @@
       --pink: #ff2e93;
       --cyan: #00e5ff;
       --yellow: #ffe600;
-      --violet: #9b5de5;
       --orange: #ff6b00;
-      --glow-a: rgba(255, 46, 147, 0.28);
-      --glow-b: rgba(0, 229, 255, 0.24);
-      --glow-c: rgba(200, 255, 0, 0.18);
-      --border: rgba(248, 247, 255, 0.14);
+      --violet: #9d5cff;
+      --orb1: rgba(255, 46, 147, 0.28);
+      --orb2: rgba(0, 229, 255, 0.24);
+      --orb3: rgba(200, 255, 0, 0.18);
+      --border: rgba(248, 247, 255, 0.15);
     }
 
     body[data-theme="sunset"] {
-      --bg: #140717;
-      --bg-elev: #220d26;
-      --card: #24102b;
-      --lime: #ffd166;
-      --pink: #ff4d6d;
-      --cyan: #ff9f1c;
-      --violet: #c77dff;
-      --glow-a: rgba(255, 77, 109, 0.30);
-      --glow-b: rgba(255, 159, 28, 0.24);
-      --glow-c: rgba(199, 125, 255, 0.22);
+      --bg: #120612;
+      --card: #1f0e20;
+      --lime: #ffbe0b;
+      --pink: #ff006e;
+      --cyan: #fb5607;
+      --orb1: rgba(255, 0, 110, 0.30);
+      --orb2: rgba(251, 86, 7, 0.26);
+      --orb3: rgba(255, 190, 11, 0.20);
     }
 
-    body[data-theme="mint"] {
-      --bg: #051316;
-      --bg-elev: #0b2025;
-      --card: #0e242a;
-      --lime: #00f5a0;
-      --pink: #00d9f5;
-      --cyan: #72efdd;
-      --violet: #ffb703;
-      --glow-a: rgba(0, 245, 160, 0.26);
-      --glow-b: rgba(0, 217, 245, 0.24);
-      --glow-c: rgba(255, 183, 3, 0.18);
+    body[data-theme="cyber"] {
+      --bg: #041016;
+      --card: #0c1f29;
+      --lime: #00f5d4;
+      --pink: #9b5de5;
+      --cyan: #00bbf9;
+      --orb1: rgba(0, 245, 212, 0.25);
+      --orb2: rgba(0, 187, 249, 0.26);
+      --orb3: rgba(155, 93, 229, 0.24);
     }
 
-    body[data-theme="royal"] {
-      --bg: #0c071a;
-      --bg-elev: #170e2e;
-      --card: #1a1134;
-      --lime: #ffd60a;
-      --pink: #ff3b7f;
-      --cyan: #8b5cf6;
-      --violet: #38bdf8;
-      --glow-a: rgba(139, 92, 246, 0.32);
-      --glow-b: rgba(255, 59, 127, 0.26);
-      --glow-c: rgba(255, 214, 10, 0.18);
+    body[data-theme="acid"] {
+      --bg: #090b08;
+      --card: #141811;
+      --lime: #c8ff00;
+      --pink: #ff2e93;
+      --cyan: #ffe600;
+      --orb1: rgba(200, 255, 0, 0.22);
+      --orb2: rgba(255, 230, 0, 0.20);
+      --orb3: rgba(255, 46, 147, 0.20);
     }
 
     * { box-sizing: border-box; }
@@ -75,9 +69,9 @@
       font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
       background-color: var(--bg);
       background-image:
-        radial-gradient(circle at 10% 12%, var(--glow-a), transparent 38%),
-        radial-gradient(circle at 88% 16%, var(--glow-b), transparent 40%),
-        radial-gradient(circle at 50% 88%, var(--glow-c), transparent 45%);
+        radial-gradient(circle at 12% 14%, var(--orb1), transparent 36%),
+        radial-gradient(circle at 86% 18%, var(--orb2), transparent 38%),
+        radial-gradient(circle at 50% 88%, var(--orb3), transparent 44%);
       transition: background-color 0.35s ease;
       min-height: 100vh;
       overflow-x: hidden;
@@ -152,15 +146,18 @@
 
     /* Hero */
     .hero {
+      position: relative;
       display: grid;
       grid-template-columns: 1.35fr 0.65fr;
       gap: 28px;
       align-items: center;
       padding: 40px;
       border-radius: 28px;
-      background: linear-gradient(145deg, rgba(25, 18, 54, 0.92), rgba(14, 10, 32, 0.92));
-      border: 1.5px solid var(--border);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      background:
+        linear-gradient(145deg, rgba(25, 18, 54, 0.90), rgba(14, 10, 32, 0.92)) padding-box,
+        linear-gradient(125deg, var(--lime), var(--cyan), var(--pink), var(--orange)) border-box;
+      border: 2px solid transparent;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.50), 0 0 42px rgba(255, 46, 147, 0.14);
       margin-bottom: 22px;
     }
 
@@ -304,24 +301,41 @@
     .ticker {
       overflow: hidden;
       border-radius: 14px;
-      background: linear-gradient(90deg, var(--lime), var(--cyan), var(--pink), var(--lime));
-      background-size: 240% 100%;
+      background: linear-gradient(90deg, var(--lime), var(--cyan), var(--pink), var(--yellow));
       color: #0b0816;
       border: 2px solid #0b0816;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
-      margin-bottom: 42px;
+      box-shadow: 0 10px 28px rgba(0, 229, 255, 0.16);
+      margin-bottom: 34px;
       padding: 11px 0;
       font-family: "Syne", sans-serif;
       font-weight: 800;
       font-size: 0.85rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      animation: shiftBg 8s linear infinite;
     }
-    @keyframes shiftBg {
-      0% { background-position: 0% 50%; }
-      100% { background-position: 240% 50%; }
+
+    /* Style Range Chips */
+    .style-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 30px;
     }
+    .style-chip {
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--ink);
+    }
+    .style-chip.c1 { border-color: rgba(200, 255, 0, 0.55); color: #c8ff00; }
+    .style-chip.c2 { border-color: rgba(0, 229, 255, 0.55); color: #00e5ff; }
+    .style-chip.c3 { border-color: rgba(255, 46, 147, 0.55); color: #ff6eb4; }
+    .style-chip.c4 { border-color: rgba(255, 230, 0, 0.55); color: #ffe600; }
+    .style-chip.c5 { border-color: rgba(255, 107, 0, 0.55); color: #ff944d; }
+    .style-chip.c6 { border-color: rgba(157, 92, 255, 0.55); color: #c299ff; }
 
     .ticker-track {
       display: flex;
@@ -395,13 +409,6 @@
       margin-bottom: 48px;
     }
 
-    .card:nth-child(6n+1):hover { border-color: var(--lime); box-shadow: 0 18px 40px rgba(0,0,0,.48), 0 0 28px rgba(200,255,0,.22); }
-    .card:nth-child(6n+2):hover { border-color: var(--pink); box-shadow: 0 18px 40px rgba(0,0,0,.48), 0 0 28px rgba(255,46,147,.25); }
-    .card:nth-child(6n+3):hover { border-color: var(--cyan); box-shadow: 0 18px 40px rgba(0,0,0,.48), 0 0 28px rgba(0,229,255,.24); }
-    .card:nth-child(6n+4):hover { border-color: var(--yellow); box-shadow: 0 18px 40px rgba(0,0,0,.48), 0 0 28px rgba(255,230,0,.22); }
-    .card:nth-child(6n+5):hover { border-color: var(--violet); box-shadow: 0 18px 40px rgba(0,0,0,.48), 0 0 28px rgba(155,93,229,.26); }
-    .card:nth-child(6n+6):hover { border-color: var(--orange); box-shadow: 0 18px 40px rgba(0,0,0,.48), 0 0 28px rgba(255,107,0,.24); }
-
     .card {
       background: var(--card);
       border: 1.5px solid var(--border);
@@ -410,13 +417,21 @@
       display: flex;
       flex-direction: column;
       cursor: pointer;
-      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+      --card-glow: var(--lime);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
+    .card:nth-child(6n+1) { --card-glow: #c8ff00; }
+    .card:nth-child(6n+2) { --card-glow: #ff2e93; }
+    .card:nth-child(6n+3) { --card-glow: #00e5ff; }
+    .card:nth-child(6n+4) { --card-glow: #ffe600; }
+    .card:nth-child(6n+5) { --card-glow: #ff6b00; }
+    .card:nth-child(6n+6) { --card-glow: #9d5cff; }
+
     .card:hover {
-      transform: translateY(-5px);
-      border-color: rgba(200, 255, 0, 0.65);
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 26px rgba(200, 255, 0, 0.14);
+      transform: translateY(-6px) scale(1.01);
+      border-color: var(--card-glow);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.5), 0 0 28px color-mix(in srgb, var(--card-glow) 32%, transparent);
     }
 
     .media {
@@ -488,7 +503,20 @@
       border-radius: 22px;
       background: rgba(21, 16, 44, 0.85);
       border: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
     }
+    .step::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--lime);
+    }
+    .step:nth-child(2)::before { background: var(--cyan); }
+    .step:nth-child(3)::before { background: var(--pink); }
 
     .step-num {
       font-family: "Syne", sans-serif;
@@ -648,11 +676,11 @@
         <a href="#work">Gallery</a>
         <a href="#process">Process</a>
         <a href="https://giphy.com/channel/rajs26" target="_blank" rel="noopener">GIPHY ↗</a>
-        <div class="swatches" title="Switch full color palette">
-          <button class="swatch active" data-theme="neon" style="background:linear-gradient(135deg,#c8ff00,#ff2e93)" aria-label="Neon Pop palette"></button>
-          <button class="swatch" data-theme="sunset" style="background:linear-gradient(135deg,#ff4d6d,#ffd166)" aria-label="Sunset Coral palette"></button>
-          <button class="swatch" data-theme="mint" style="background:linear-gradient(135deg,#00f5a0,#00d9f5)" aria-label="Cyber Mint palette"></button>
-          <button class="swatch" data-theme="royal" style="background:linear-gradient(135deg,#8b5cf6,#ffd60a)" aria-label="Royal Gold palette"></button>
+        <div class="swatches" title="Switch site palette">
+          <button class="swatch active" data-theme="aurora" style="background:linear-gradient(135deg,#c8ff00,#00e5ff,#ff2e93)" aria-label="Aurora theme"></button>
+          <button class="swatch" data-theme="sunset" style="background:linear-gradient(135deg,#ffbe0b,#fb5607,#ff006e)" aria-label="Sunset theme"></button>
+          <button class="swatch" data-theme="cyber" style="background:linear-gradient(135deg,#00f5d4,#00bbf9,#9b5de5)" aria-label="Cyber theme"></button>
+          <button class="swatch" data-theme="acid" style="background:linear-gradient(135deg,#c8ff00,#ffe600,#ff2e93)" aria-label="Acid theme"></button>
         </div>
       </div>
     </nav>
@@ -696,6 +724,15 @@
         <span>Fresh Daily</span><span>✦</span>
         <span>@Rajs26</span><span>✦</span>
       </div>
+    </div>
+
+    <div class="style-strip" aria-label="Motion styles">
+      <span class="style-chip c1">Retro Terminal</span>
+      <span class="style-chip c2">Comic Boom</span>
+      <span class="style-chip c3">Spinning Vinyl</span>
+      <span class="style-chip c4">Neon Equalizer</span>
+      <span class="style-chip c5">Speech Bubbles</span>
+      <span class="style-chip c6">Die-Cut Badges</span>
     </div>
 
     <section id="work">
@@ -844,7 +881,7 @@
         document.querySelectorAll(".swatch").forEach(s => s.classList.remove("active"));
         sw.classList.add("active");
         const theme = sw.dataset.theme;
-        if (theme === "neon") {
+        if (theme === "aurora") {
           document.body.removeAttribute("data-theme");
         } else {
           document.body.setAttribute("data-theme", theme);
