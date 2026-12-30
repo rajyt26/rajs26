@@ -1,0 +1,20 @@
+﻿[
+  {
+    "title": "RAJS26",
+    "type": "Avatar",
+    "imageUrl": "./assets/avatar.gif",
+    "pageUrl": "https://giphy.com/channel/rajs26"
+  },
+  {
+    "title": "YES!",
+    "type": "GIF",
+    "imageUrl": "./assets/yes.gif",
+    "pageUrl": "https://giphy.com/channel/rajs26"
+  },
+  {
+    "title": "NOPE",
+    "type": "Sticker",
+    "imageUrl": "./assets/nope-sticker.gif",
+    "pageUrl": "https://giphy.com/channel/rajs26"
+  }
+]

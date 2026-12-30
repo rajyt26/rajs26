@@ -1,0 +1,246 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rajs26 â€” Original GIF &amp; Sticker Studio</title>
+  <meta name="description" content="Original neo-brutalist kinetic typography GIFs and transparent reaction stickers." />
+  <style>
+    :root {
+      --bg: #C8FF00;
+      --card: #FFFDF5;
+      --ink: #111111;
+      --accent: #FF2E93;
+      --accent-alt: #00E5FF;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Arial Black", "Impact", system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background-color: var(--bg);
+      background-image: radial-gradient(var(--ink) 1.6px, transparent 1.6px);
+      background-size: 28px 28px;
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 6px solid var(--ink);
+      border-radius: 24px;
+      box-shadow: 10px 10px 0 var(--ink);
+      padding: 32px;
+      margin-bottom: 36px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--ink);
+      border: 4px solid var(--ink);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      box-shadow: 4px 4px 0 var(--ink);
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 5vw, 3.6rem);
+      line-height: 1.02;
+      text-transform: uppercase;
+    }
+
+    .bio {
+      margin: 0 0 22px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-weight: 600;
+      font-size: 1.05rem;
+      line-height: 1.5;
+      max-width: 680px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--accent-alt);
+      border: 4px solid var(--ink);
+      border-radius: 14px;
+      padding: 12px 20px;
+      font-size: 15px;
+      text-transform: uppercase;
+      box-shadow: 5px 5px 0 var(--ink);
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+
+    .btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 7px 7px 0 var(--ink);
+    }
+
+    .btn.secondary {
+      background: var(--card);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 5px solid var(--ink);
+      border-radius: 20px;
+      box-shadow: 7px 7px 0 var(--ink);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .media {
+      aspect-ratio: 1 / 1;
+      background-color: #f4f4f0;
+      background-image:
+        linear-gradient(45deg, #e5e5df 25%, transparent 25%),
+        linear-gradient(-45deg, #e5e5df 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, #e5e5df 75%),
+        linear-gradient(-45deg, transparent 75%, #e5e5df 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 5px solid var(--ink);
+    }
+
+    .media img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .meta {
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 14px;
+    }
+
+    .tag {
+      font-size: 11px;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border: 3px solid var(--ink);
+      border-radius: 999px;
+      background: #FFE600;
+    }
+
+    .empty {
+      background: var(--card);
+      border: 5px dashed var(--ink);
+      border-radius: 20px;
+      padding: 28px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-weight: 600;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="badge">Original Motion Studio</div>
+      <h1 id="brand-name">Rajs26</h1>
+      <p class="bio" id="brand-bio">
+        Bold kinetic typography GIFs and transparent-background reaction stickers crafted in a unified neo-brutalist neon-pop style. Every loop on this page is 100% original artwork.
+      </p>
+      <div class="cta-row">
+        <a id="giphy-link" class="btn" href="https://giphy.com/" target="_blank" rel="noopener">View on GIPHY</a>
+        <a id="contact-link" class="btn secondary" href="https://giphy.com/channel/rajs26">Channel</a>
+      </div>
+    </section>
+
+    <section aria-label="Featured GIFs and Stickers">
+      <div id="gallery" class="grid"></div>
+    </section>
+
+    <footer>
+      &copy; <span id="year"></span> <span id="footer-brand">Rajs26</span> &mdash; Original GIFs &amp; Stickers
+    </footer>
+  </main>
+
+  <script>
+    const CONFIG = {
+      brandName: "Rajs26",
+      bio: "Bold kinetic typography GIFs and transparent-background reaction stickers crafted in a unified neo-brutalist neon-pop style. Every loop on this page is 100% original artwork.",
+      giphyProfileUrl: "https://giphy.com/channel/rajs26",
+      contactEmail: "https://giphy.com/channel/rajs26"
+    };
+
+    document.getElementById("brand-name").textContent = CONFIG.brandName;
+    document.getElementById("footer-brand").textContent = CONFIG.brandName;
+    document.getElementById("brand-bio").textContent = CONFIG.bio;
+    document.getElementById("giphy-link").href = CONFIG.giphyProfileUrl;
+    document.getElementById("contact-link").href = CONFIG.contactEmail;
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    async function loadGallery() {
+      const container = document.getElementById("gallery");
+      try {
+        const res = await fetch("./gifs.json");
+        const items = await res.json();
+        if (!Array.isArray(items) || items.length === 0) {
+          container.innerHTML = `<div class="empty">Add your best GIFs or GIPHY URLs to <code>gifs.json</code> to showcase them here.</div>`;
+          return;
+        }
+        container.innerHTML = items.map(item => `
+          <article class="card">
+            <div class="media">
+              <a href="${item.pageUrl || item.imageUrl}" target="_blank" rel="noopener">
+                <img src="${item.imageUrl}" alt="${item.title}" loading="lazy" />
+              </a>
+            </div>
+            <div class="meta">
+              <span>${item.title}</span>
+              <span class="tag">${item.type || "GIF"}</span>
+            </div>
+          </article>
+        `).join("");
+      } catch {
+        container.innerHTML = `<div class="empty">Could not load <code>gifs.json</code>. Place it next to <code>index.html</code> in your public GitHub Pages repo.</div>`;
+      }
+    }
+
+    loadGallery();
+  </script>
+</body>
+</html>
+
