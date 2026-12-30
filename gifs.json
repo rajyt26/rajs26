@@ -1,13 +1,11 @@
 ﻿[
-  { "title": "SHIP!", "type": "GIF", "imageUrl": "./assets/ship-terminal.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
-  { "title": "BOOM!", "type": "Sticker", "imageUrl": "./assets/boom-comic-sticker.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
-  { "title": "VIBE SPIN", "type": "Sticker", "imageUrl": "./assets/spin-vinyl-sticker.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
-  { "title": "HYPE!", "type": "GIF", "imageUrl": "./assets/hype-bar.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "SEMMA!", "type": "GIF", "imageUrl": "./assets/semma.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "MASS!", "type": "Sticker", "imageUrl": "./assets/mass-sticker.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "VANAKKAM", "type": "GIF", "imageUrl": "./assets/vanakkam.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "ILLA BRO", "type": "Sticker", "imageUrl": "./assets/illa-bro-sticker.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "THERI!", "type": "GIF", "imageUrl": "./assets/theri.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "SOLLU", "type": "Sticker", "imageUrl": "./assets/sollu-sticker.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
   { "title": "YES!", "type": "GIF", "imageUrl": "./assets/yes.gif", "pageUrl": "https://giphy.com/gifs/yes-agree-approved-I3DEDjh92apfmycznx" },
   { "title": "NOPE", "type": "Sticker", "imageUrl": "./assets/nope-sticker.gif", "pageUrl": "https://giphy.com/stickers/no-nope-denied-QfuEA83gF3Sk12Hgts" },
-  { "title": "BRB", "type": "GIF", "imageUrl": "./assets/brb.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
-  { "title": "VIBE", "type": "Sticker", "imageUrl": "./assets/vibe-sticker.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
-  { "title": "LOAD...", "type": "GIF", "imageUrl": "./assets/loading.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
-  { "title": "GG", "type": "Sticker", "imageUrl": "./assets/gg-sticker.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
   { "title": "RAJS26", "type": "Avatar", "imageUrl": "./assets/avatar.gif", "pageUrl": "https://giphy.com/channel/rajs26" }
 ]
