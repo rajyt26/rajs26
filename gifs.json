@@ -1,7 +1,7 @@
 ﻿[
   { "title": "RAJS26", "type": "Avatar", "imageUrl": "./assets/avatar.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
-  { "title": "YES!", "type": "GIF", "imageUrl": "./assets/yes.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
-  { "title": "NOPE", "type": "Sticker", "imageUrl": "./assets/nope-sticker.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
+  { "title": "YES!", "type": "GIF", "imageUrl": "./assets/yes.gif", "pageUrl": "https://giphy.com/gifs/yes-agree-approved-I3DEDjh92apfmycznx" },
+  { "title": "NOPE", "type": "Sticker", "imageUrl": "./assets/nope-sticker.gif", "pageUrl": "https://giphy.com/stickers/no-nope-denied-QfuEA83gF3Sk12Hgts" },
   { "title": "BRB", "type": "GIF", "imageUrl": "./assets/brb.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
   { "title": "VIBE", "type": "Sticker", "imageUrl": "./assets/vibe-sticker.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
   { "title": "LOAD...", "type": "GIF", "imageUrl": "./assets/loading.gif", "pageUrl": "https://giphy.com/channel/rajs26" },
