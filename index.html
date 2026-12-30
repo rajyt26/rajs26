@@ -19,7 +19,51 @@
       --pink: #ff2e93;
       --cyan: #00e5ff;
       --yellow: #ffe600;
+      --violet: #9b5de5;
+      --orange: #ff6b00;
+      --glow-a: rgba(255, 46, 147, 0.28);
+      --glow-b: rgba(0, 229, 255, 0.24);
+      --glow-c: rgba(200, 255, 0, 0.18);
       --border: rgba(248, 247, 255, 0.14);
+    }
+
+    body[data-theme="sunset"] {
+      --bg: #140717;
+      --bg-elev: #220d26;
+      --card: #24102b;
+      --lime: #ffd166;
+      --pink: #ff4d6d;
+      --cyan: #ff9f1c;
+      --violet: #c77dff;
+      --glow-a: rgba(255, 77, 109, 0.30);
+      --glow-b: rgba(255, 159, 28, 0.24);
+      --glow-c: rgba(199, 125, 255, 0.22);
+    }
+
+    body[data-theme="mint"] {
+      --bg: #051316;
+      --bg-elev: #0b2025;
+      --card: #0e242a;
+      --lime: #00f5a0;
+      --pink: #00d9f5;
+      --cyan: #72efdd;
+      --violet: #ffb703;
+      --glow-a: rgba(0, 245, 160, 0.26);
+      --glow-b: rgba(0, 217, 245, 0.24);
+      --glow-c: rgba(255, 183, 3, 0.18);
+    }
+
+    body[data-theme="royal"] {
+      --bg: #0c071a;
+      --bg-elev: #170e2e;
+      --card: #1a1134;
+      --lime: #ffd60a;
+      --pink: #ff3b7f;
+      --cyan: #8b5cf6;
+      --violet: #38bdf8;
+      --glow-a: rgba(139, 92, 246, 0.32);
+      --glow-b: rgba(255, 59, 127, 0.26);
+      --glow-c: rgba(255, 214, 10, 0.18);
     }
 
     * { box-sizing: border-box; }
@@ -31,9 +75,10 @@
       font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
       background-color: var(--bg);
       background-image:
-        radial-gradient(circle at 12% 14%, rgba(255, 46, 147, 0.22), transparent 36%),
-        radial-gradient(circle at 86% 18%, rgba(0, 229, 255, 0.20), transparent 38%),
-        radial-gradient(circle at 50% 88%, rgba(200, 255, 0, 0.14), transparent 42%);
+        radial-gradient(circle at 10% 12%, var(--glow-a), transparent 38%),
+        radial-gradient(circle at 88% 16%, var(--glow-b), transparent 40%),
+        radial-gradient(circle at 50% 88%, var(--glow-c), transparent 45%);
+      transition: background-color 0.35s ease;
       min-height: 100vh;
       overflow-x: hidden;
     }
@@ -259,17 +304,23 @@
     .ticker {
       overflow: hidden;
       border-radius: 14px;
-      background: var(--lime);
+      background: linear-gradient(90deg, var(--lime), var(--cyan), var(--pink), var(--lime));
+      background-size: 240% 100%;
       color: #0b0816;
       border: 2px solid #0b0816;
-      box-shadow: 0 8px 24px rgba(200, 255, 0, 0.12);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
       margin-bottom: 42px;
-      padding: 10px 0;
+      padding: 11px 0;
       font-family: "Syne", sans-serif;
       font-weight: 800;
       font-size: 0.85rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
+      animation: shiftBg 8s linear infinite;
+    }
+    @keyframes shiftBg {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 240% 50%; }
     }
 
     .ticker-track {
@@ -343,6 +394,13 @@
       gap: 20px;
       margin-bottom: 48px;
     }
+
+    .card:nth-child(6n+1):hover { border-color: var(--lime); box-shadow: 0 18px 40px rgba(0,0,0,.48), 0 0 28px rgba(200,255,0,.22); }
+    .card:nth-child(6n+2):hover { border-color: var(--pink); box-shadow: 0 18px 40px rgba(0,0,0,.48), 0 0 28px rgba(255,46,147,.25); }
+    .card:nth-child(6n+3):hover { border-color: var(--cyan); box-shadow: 0 18px 40px rgba(0,0,0,.48), 0 0 28px rgba(0,229,255,.24); }
+    .card:nth-child(6n+4):hover { border-color: var(--yellow); box-shadow: 0 18px 40px rgba(0,0,0,.48), 0 0 28px rgba(255,230,0,.22); }
+    .card:nth-child(6n+5):hover { border-color: var(--violet); box-shadow: 0 18px 40px rgba(0,0,0,.48), 0 0 28px rgba(155,93,229,.26); }
+    .card:nth-child(6n+6):hover { border-color: var(--orange); box-shadow: 0 18px 40px rgba(0,0,0,.48), 0 0 28px rgba(255,107,0,.24); }
 
     .card {
       background: var(--card);
@@ -590,10 +648,11 @@
         <a href="#work">Gallery</a>
         <a href="#process">Process</a>
         <a href="https://giphy.com/channel/rajs26" target="_blank" rel="noopener">GIPHY ↗</a>
-        <div class="swatches" title="Switch accent color">
-          <button class="swatch active" data-accent="#c8ff00" style="background:#c8ff00" aria-label="Lime accent"></button>
-          <button class="swatch" data-accent="#00e5ff" style="background:#00e5ff" aria-label="Cyan accent"></button>
-          <button class="swatch" data-accent="#ff2e93" style="background:#ff2e93" aria-label="Pink accent"></button>
+        <div class="swatches" title="Switch full color palette">
+          <button class="swatch active" data-theme="neon" style="background:linear-gradient(135deg,#c8ff00,#ff2e93)" aria-label="Neon Pop palette"></button>
+          <button class="swatch" data-theme="sunset" style="background:linear-gradient(135deg,#ff4d6d,#ffd166)" aria-label="Sunset Coral palette"></button>
+          <button class="swatch" data-theme="mint" style="background:linear-gradient(135deg,#00f5a0,#00d9f5)" aria-label="Cyber Mint palette"></button>
+          <button class="swatch" data-theme="royal" style="background:linear-gradient(135deg,#8b5cf6,#ffd60a)" aria-label="Royal Gold palette"></button>
         </div>
       </div>
     </nav>
@@ -784,7 +843,12 @@
       sw.addEventListener("click", () => {
         document.querySelectorAll(".swatch").forEach(s => s.classList.remove("active"));
         sw.classList.add("active");
-        document.documentElement.style.setProperty("--lime", sw.dataset.accent);
+        const theme = sw.dataset.theme;
+        if (theme === "neon") {
+          document.body.removeAttribute("data-theme");
+        } else {
+          document.body.setAttribute("data-theme", theme);
+        }
       });
     });
 
